@@ -31,4 +31,4 @@ Mostrar Imagem
 Mostrar Imagem
 
 
-"Tecnologia é aprendizado contínuo." 🚀
+"Tecnologia é aprendizado contínuo." 🚀 
